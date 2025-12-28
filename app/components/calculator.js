@@ -49,7 +49,7 @@ const Calculator = () => {
         <button onClick={getValue} value="+">+</button>
 
         <button onClick={getValue} value="0">0</button>
-        <button onClick={getValue} value="Back">Back</button>
+        <button onClick={getValue} value="Back"></button>
         <button onClick={calculation} >=</button>
         <button onClick={getValue} value="/">/</button>
       
