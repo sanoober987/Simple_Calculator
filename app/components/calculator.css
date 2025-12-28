@@ -1,0 +1,78 @@
+/* Full page background */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2); /* Purple-blue gradient */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Calculator container */
+.container {
+  background-color: #1c1c1c; /* Dark background */
+  padding: 20px 25px;
+  border-radius: 20px;
+  width: 320px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Input field */
+input {
+  width: 100%;
+  height: 50px;
+  text-align: right;
+  font-size: 28px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 20px;
+  color: #fff;
+  background-color: #333;
+  box-shadow: inset 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Button container */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Buttons */
+button {
+  width: 70px;
+  height: 60px;
+  margin: 5px;
+  font-size: 20px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+  background-color: #444;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Hover and active effects */
+button:hover {
+  transform: scale(1.05);
+  background-color: #555;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operator buttons */
+button:nth-child(4n) {
+  background-color: #ff9500;
+  color: white;
+}
+
+/* AC & Back buttons */
+button[value="AC"], button[value="Back"] {
+  background-color: #ff3b30;
+  color: white;
+}
